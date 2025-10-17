@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal portfoilo Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/30c65c5643.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="Photos/" class="Photos">
+                <ul id="sidemenu">
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#Projects">Projects</a></li>
+                    <li><a href="#portfolio">Portfoilo</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-Text">
+                <h1>Hi, My Self<span><br> R Jayanth</span> <br></h1>
+            </div>
+        </div>
+    </div>
+    <!-- about -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="Photos/my profile.jpg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Recusandae, officiis? Saepe odio, ipsum
+                        accusamus accusantium repellat, inventore eius, consequatur assumenda nesciunt optio excepturi
+                        at fugiat possimus adipisci soluta? Rerum, dolor.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                        <p class="tab-links" onclick="opentab('Leadership & Involvement')"> Leadership & Involvement</p>
+                    </div>
+                    <div class="tab-contents" id="Skills">
+                        <ul>
+                            <li><span>Languages</span><br>Java,python,c</li>
+                            <li><span>Frameworks</span><br>Rect.Js,Node.js</li>
+                            <li><span>Frontend</span><br>HTML,Css,Js</li>
+                            <li><span>Database</span><br>MySQl</li>
+                            <li><span>Tools</span>VS Code<br></li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents active-tab" id="Education">
+                        <ul>
+                            <li><span>Keshav Memorial Engineering College</span><br>Hyderabad CGPA:7.2 Expected 2026
+                            </li>
+                            <li><span>Trinity junior college</span><br>Percentage:68.7,Karimnagar,2020-2022</li>
+                            <li><span>Bhagavathi English Medium High Schoo</span><br> CGPA: 10.0, Karimnagar,2019-2020
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Leadership & Involvement">
+                        <ul>
+                            <li><span>Project Innovator – AIDIA Club</span><br> Collaborated on projects using new
+                                technologies and community teamwork to tackle real problems.</li>
+                            <li><span> Technical Member – CSI Club</span><br> Actively engaged in tech events, coding
+                                contests, and collaborative sessions.</li>
+                            <li><span> Event Handler– KMEC Tech Fest 2024</span><br> Organized and executed events
+                                including hackathons and coding challenges.</li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--  servises  -->
+    <div id="Projects">
+        <div class="container">
+            <h1 class="sub-title">My Projects</h1>
+            <div class="Projects-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Personal Portfoilo</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi corrupti velit quos sed minus?
+                        Corporis laborum sed porro tempore. Maxime eum iure tempora dolores doloremque quis fuga
+                        excepturi temporibus nisi.</p>
+                    <a href="#">This is My Digital Resume</a>
+                </div>
+                <div>
+                    <i class="fa-sharp fa-solid fa-wand-magic-sparkles"></i>
+                    <h2>AI Resume Ranking</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi corrupti velit quos sed minus?
+                        Corporis laborum sed porro tempore. Maxime eum iure tempora dolores doloremque quis fuga
+                        excepturi temporibus nisi.</p>
+                    <a href="#">AI Resume Rankin git link</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-burger"></i>
+                    <h2>Swiggy clone app</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi corrupti velit quos sed minus?
+                        Corporis laborum sed porro tempore. Maxime eum iure tempora dolores doloremque quis fuga
+                        excepturi temporibus nisi.</p>
+                    <a href="#">swiggy clone app Git link</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- portfolio -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="Photos/work-1.png">
+                    <div class="layer">
+                        <h3>social Media App</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci tempore veritatis porro
+                            dignissimos ab veniam sapiente, ducimus blanditiis pariatur libero tenetur quae cumque ea
+                            laborum. Deserunt repellendus nobis consectetur suscipit.</p>
+                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="Photos/work-2.png">
+                    <div class="layer">
+                        <h3>social Music  App</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci tempore veritatis porro
+                            dignissimos ab veniam sapiente, ducimus blanditiis pariatur libero tenetur quae cumque ea
+                            laborum. Deserunt repellendus nobis consectetur suscipit.</p>
+                            <a href="#"><i class="fa-solid fa-music"></i></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="Photos/work-3.png">
+                    <div class="layer">
+                        <h3>Shoping App</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci tempore veritatis porro
+                            dignissimos ab veniam sapiente, ducimus blanditiis pariatur libero tenetur quae cumque ea
+                            laborum. Deserunt repellendus nobis consectetur suscipit.</p>
+                            <a href="#"><i class="fa-solid fa-cart-shopping"></i></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+    <!-- contact section -->
+     <div id="contact">
+         <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>jayanthrapala10@gmail.com.com</p>
+                    <p><i class="fa-solid fa-phone"></i>6300649849</p>
+                    <div class="social-icons">
+                        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                        <a href=""><i class="fa-solid fa-envelope"></i></a>
+                        <a href=""><i class="fa-brands fa-github"></i></a>
+                </div>
+                    <a href="Photos/My cv.pdf" download class="btn btn2">Dowanload CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Subbmit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+         </div>
+         <div class="copyright">
+            <p>Copyright © Made By R Jayanth</p>
+         </div>
+     </div>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbyl9xFuiTdr3cgxDUih7amDaP_2k6bQeed8rZN5LCWFuT3yUaFGBkUwJY3FcNrkEDY/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg=document.getElementById('msg')
+
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.innerHTML="Message sent succesfully"
+                setTimeout(function(){
+                    msg.innerHTML=""
+                },5000)
+                form.reset()
+            })
+            .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+    <script src="index.js"></script>
+    
+</body>
+
+</html>
